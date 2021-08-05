@@ -8,7 +8,7 @@ https://github.com/AllCoinLab/AutoShill
 If you want to use image,  
 replace image file for img/shill.png  
 **CHECK 'IMAGE RESTRICTIONS'**  
-![plot](./res/cfg.png)
+![cfg](https://user-images.githubusercontent.com/86149297/128336586-ba0e4979-80b2-4395-9824-aaaa59a24ba0.png)
 
 4-1. cfg/app.txt  
 Write down api_id, api_hash and phone number
