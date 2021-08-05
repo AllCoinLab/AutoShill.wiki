@@ -1,5 +1,3 @@
-# Instruction for the windows version
-
 1. Go to github
 https://github.com/AllCoinLab/AutoShill
 
