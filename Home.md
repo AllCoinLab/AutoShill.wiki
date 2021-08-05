@@ -2,7 +2,7 @@ Welcome to the AutoShill wiki!
 There are 2 versions, web version and windows version.  
 
 1. windows version  
-Easy to use  
+**EASY** to use  
 Access / control with mobile phone needs remote app  
 
 2. web version  
