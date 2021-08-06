@@ -1,54 +1,63 @@
-1. Open this link  
+# 1. Open this link  
 https://colab.research.google.com/drive/1RSpC0acWMPn0oju-AhuiXW5AGwp1xy01?usp=sharing
 
-3. Login with your google account  
+# 2. Login with your google account  
 This is one of Official Google Page, check yourself :)  
 (Ignore if you have already logged in.)
 
-3-1. If you want to save it and use again, 
-Click 'Copy to Drive' at the top menu.  
+# 3. Click 'Copy to Drive' at the top menu to save to your drive.
+It should be done because you need to use it later.  
+![image](https://user-images.githubusercontent.com/86149297/128555920-8e3aafe5-53d2-4166-9ffd-ec9f894ae5d4.png)
 
-3-2. When copy to drive worked, save the url for the future use.
-### You can also access this url by mobile phone
+# 4. When copy to drive worked, copy this url for the future use.  
+You can save/load freely by using this url (with google login)  
+### You can also access and control this url by mobile phone  
+![image](https://user-images.githubusercontent.com/86149297/128556204-9284cb76-2734-4a45-93a1-3d4aa11046b7.png)
 
-4. Fill all the infos in the web page  
-If you want to use with image,  
-you need to upload the image first.  
-Check step 1 ~ 4 in section 'Access local files through the file-explorer' in this link:  
-https://neptune.ai/blog/google-colab-dealing-with-files
-**CHECK IMAGE RESTRICTIONS**
+# 4. Fill all the infos in the web page  
+### Follow instructions in each section  
 
-4-1. /content/AutoShill/cfg/app.txt  
-Write down api_id, api_hash and phone number
+## 4-1. /content/AutoShill/cfg/app.txt  
+Write down api_id, api_hash and phone number  
 
-4-2. /content/AutoShill/cfg/ctrl.txt  
+![image](https://user-images.githubusercontent.com/86149297/128556548-6e02d09c-e338-4568-a59d-95e5b71c2667.png)
+
+
+## 4-2. /content/AutoShill/cfg/ctrl.txt  
 Set values to control this program  
-(upload with image is controlled in here)
+(upload with image is controlled in here)  
+### If you want to use image for shilling, replace image file in img/shill.png  
+Check step 1 ~ 4 in section 'Access local files through the file-explorer' in this link
+https://neptune.ai/blog/google-colab-dealing-with-files  
+### **CHECK 'IMAGE RESTRICTIONS' for limitations**  
+![image](https://user-images.githubusercontent.com/86149297/128556681-bdca27ef-601d-4e84-8783-52315fe29085.png)
 
-4-2. /content/AutoShill/cfg/groups.txt  
+
+## 4-3. /content/AutoShill/cfg/groups.txt  
 Write down all group links you want to shill like examples given
-##### You can write down based on @ link or full link
-##### MAKE SURE each groups are separated by at least ONE SPACE or NEWLINE
-##### Other than that, you don't need to care for some orders or something
-##### No need to care for space, newline count between groups.
-##### Just make sure at least ONE SPACE or NEWLINE
-##### Also no need to care for uppercase
+![image](https://user-images.githubusercontent.com/86149297/128556938-655d434e-a60b-47e2-b389-0e0bfdeb10cf.png)
+You can write down based on @ link or full link  
+MAKE SURE each groups are separated by at least ONE SPACE or NEWLINE  
+Other than that, you don't need to care for some orders, uppercase or something   
 
-4-3. /content/AutoShill/cfg/shill.txt  
+## 4-3. /content/AutoShill/cfg/shill.txt  
 Write down shill text
+![image](https://user-images.githubusercontent.com/86149297/128557098-8bd0c532-0b92-4494-9677-141744379ff9.png)
 
-5. Follow instruction of this demo video  
-https://youtu.be/w5V9rBg2T1g
+# 5. Click each play button to execute the program
+![image](https://user-images.githubusercontent.com/86149297/128557281-f06071e7-378b-4924-a213-58d1c8e48ca7.png)
+Follow instruction of this demo video  
+https://youtu.be/w5V9rBg2T1g  
 ### EDIT: no need to input phone number at this step now
-Input code will be asked to you.
-And telegram will send you the login code.
-Write in down.
-And it will never be asked again in normal cases.
+Login code will be asked to you.
+At the same time, 'Official Telegram' will send you the login code in the Telegram.  
+![image](https://user-images.githubusercontent.com/86149297/128552964-d148d33f-89ef-4582-8e60-d802f4dfdd68.png)
 
-6. Check shilling is being processed (DEMO video)  
+
+# 6. Check shilling is being processed (DEMO video)  
 https://youtu.be/XXkYkA9XJ1g
 
-7. **Enjoy 24/7 Shilling :)**
+# 7. **Enjoy 24/7 Shilling :)**
 
 + Some people reported that web provided by google consistently checks activity of the user  
 If this happens, runtime will be closed with popup message.
