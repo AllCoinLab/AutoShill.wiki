@@ -34,35 +34,31 @@ Set values to control this program
 Write down all group links you want to shill like examples given  
 ![image](https://user-images.githubusercontent.com/86149297/128552363-2273ec18-15d7-4f34-8e86-34e1f9544d5d.png)
 
-You can write down based on @ link or full link
-MAKE SURE each groups are separated by at least ONE SPACE or NEWLINE
-Other than that, you don't need to care for some orders or something
-No need to care for space, newline count between groups.
-Just make sure at least ONE SPACE or NEWLINE
-Also no need to care for uppercase
+You can write down based on @ link or full link  
+MAKE SURE each groups are separated by at least ONE SPACE or NEWLINE  
+Other than that, you don't need to care for some orders, uppercase or something   
 
 ## 4-4. cfg/shill.txt  
 Write down shill text  
 ![image](https://user-images.githubusercontent.com/86149297/128552583-61ac924d-4548-4fa1-b575-e2e8e7d7e814.png)
 
 # 5. Double Click down.exe to download latest windows exe file  
-(Github limits transferring large file so this is the workaround)  
+Github limits transferring large file so this is the workaround
 
 # 6. Double Click tg.exe to start the shilling program
-### It may take long time for actual shilling  
-### as it gathers and analyzes all of your target group to do the optimized shilling  
+It may take long time for actual shilling  
+as it gathers and analyzes all of your target group to do the optimized shilling  
 
 # 7. If you are using this first time, login code will be asked to you.  
 ![image](https://user-images.githubusercontent.com/86149297/128553291-e6a97a4d-8f0b-4969-96ef-afc05bc68358.png)
 
 At the same time, 'Official Telegram' will send you the login code in the Telegram.  
-U
 ![image](https://user-images.githubusercontent.com/86149297/128552964-d148d33f-89ef-4582-8e60-d802f4dfdd68.png)
 
 It will never be asked again unless you erase your session.
 
 # 7. Check shilling is being processed (DEMO video)  
-https://youtu.be/XXkYkA9XJ1g
+https://youtu.be/XXkYkA9XJ1g  
 ![image](https://user-images.githubusercontent.com/86149297/128553466-c71cf9ea-84c6-492c-9192-a2d63362ff62.png)
 
 # 8. **Enjoy 24/7 Shilling :)**
