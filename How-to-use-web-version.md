@@ -27,29 +27,29 @@ Write down api_id, api_hash and phone number
 Set values to control this program  
 (upload with image is controlled in here)  
 ### If you want to use image for shilling, replace image file in img/shill.png  
-Check step 1 ~ 4 in section 'Access local files through the file-explorer' in this link
+Check step 1 ~ 4 in section 'Access local files through the file-explorer' in this link  
 https://neptune.ai/blog/google-colab-dealing-with-files  
 ### **CHECK 'IMAGE RESTRICTIONS' for limitations**  
 ![image](https://user-images.githubusercontent.com/86149297/128556681-bdca27ef-601d-4e84-8783-52315fe29085.png)
 
 
-## 4-3. /content/AutoShill/cfg/groups.txt  
-Write down all group links you want to shill like examples given
-![image](https://user-images.githubusercontent.com/86149297/128556938-655d434e-a60b-47e2-b389-0e0bfdeb10cf.png)
+## 4-3. /content/AutoShill/cfg/groups.txt
+Write down all group links you want to shill like examples given  
+![image](https://user-images.githubusercontent.com/86149297/128556938-655d434e-a60b-47e2-b389-0e0bfdeb10cf.png)  
 You can write down based on @ link or full link  
 MAKE SURE each groups are separated by at least ONE SPACE or NEWLINE  
 Other than that, you don't need to care for some orders, uppercase or something   
 
 ## 4-3. /content/AutoShill/cfg/shill.txt  
-Write down shill text
+Write down shill text  
 ![image](https://user-images.githubusercontent.com/86149297/128557098-8bd0c532-0b92-4494-9677-141744379ff9.png)
 
 # 5. Click each play button to execute the program
-![image](https://user-images.githubusercontent.com/86149297/128557281-f06071e7-378b-4924-a213-58d1c8e48ca7.png)
+![image](https://user-images.githubusercontent.com/86149297/128557281-f06071e7-378b-4924-a213-58d1c8e48ca7.png)  
 Follow instruction of this demo video  
 https://youtu.be/w5V9rBg2T1g  
-### EDIT: no need to input phone number at this step now
-Login code will be asked to you.
+### EDIT: no need to input phone number at this step now  
+Login code will be asked to you.  
 At the same time, 'Official Telegram' will send you the login code in the Telegram.  
 ![image](https://user-images.githubusercontent.com/86149297/128552964-d148d33f-89ef-4582-8e60-d802f4dfdd68.png)
 
@@ -59,10 +59,10 @@ https://youtu.be/XXkYkA9XJ1g
 
 # 7. **Enjoy 24/7 Shilling :)**
 
-+ Some people reported that web provided by google consistently checks activity of the user  
-If this happens, runtime will be closed with popup message.
-But you can ignore captcha msgs.  
+
+## Issues
+Some people reported that web provided by google consistently checks activity of the user  
+If this happens, runtime will be closed.  
 But you may need to stop and play the last button in **6 HOURS** due to account based activity checking system.  
-So if you think this is happening to you,  
-do below process.  
+So if you think this is happening to you, do below process.  
 start the last play button - (around before 6 hours) - stop the last play button - start the last play button - (repeat)
