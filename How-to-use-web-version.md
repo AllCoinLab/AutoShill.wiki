@@ -40,7 +40,7 @@ At the last step, Login code will be asked to you.
 At the same time, 'Official Telegram' will send you the login code in the Telegram.  
 ![image](https://user-images.githubusercontent.com/86149297/128552964-d148d33f-89ef-4582-8e60-d802f4dfdd68.png)  
 
-Click the blinking cursor and write down the login code.  
+Click the blinking cursor and write down the login code and press enter  
 ![image](https://user-images.githubusercontent.com/86149297/128603570-b3869690-3d26-4bfe-84f6-db86a3ed35c0.png)
 
 # 6. Check shilling is being processed (DEMO video)  
