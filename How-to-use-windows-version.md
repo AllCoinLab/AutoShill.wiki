@@ -2,9 +2,7 @@
 https://github.com/AllCoinLab/AutoShill/wiki/Requirements
 
 # 0-2. And for the free trial, you need to do this
-Get the 'api_id' by doing the 'requirements' and write down here  
-**NOT YOUR TELEGRAM ID!** It is what you have got in 'Requirements'  
-https://github.com/AllCoinLab/AutoShill#how-to-use-free-trial
+https://github.com/AllCoinLab/AutoShill/wiki/How-to-do-the-Free-Trial
 
 # 1. Go to github  
 https://github.com/AllCoinLab/AutoShill
