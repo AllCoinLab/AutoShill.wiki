@@ -54,15 +54,21 @@ Other than that, you don't need to care for some orders, uppercase or something
 Write down shill text  
 ![image](https://user-images.githubusercontent.com/86149297/128557098-8bd0c532-0b92-4494-9677-141744379ff9.png)
 
-# 5. Click each play button to execute the program
+# 5. Click each play button from top to bottom to execute the program
 ![image](https://user-images.githubusercontent.com/86149297/128557281-f06071e7-378b-4924-a213-58d1c8e48ca7.png)  
 Follow instruction of this demo video  
 https://youtu.be/w5V9rBg2T1g  
+
+At the last step, 
 ### EDIT: no need to input phone number at this step now  
 Login code will be asked to you.  
-At the same time, 'Official Telegram' will send you the login code in the Telegram.  
-![image](https://user-images.githubusercontent.com/86149297/128552964-d148d33f-89ef-4582-8e60-d802f4dfdd68.png)
+![image](https://user-images.githubusercontent.com/86149297/128603570-b3869690-3d26-4bfe-84f6-db86a3ed35c0.png)
 
+At the same time, 'Official Telegram' will send you the login code in the Telegram.  
+![image](https://user-images.githubusercontent.com/86149297/128552964-d148d33f-89ef-4582-8e60-d802f4dfdd68.png)  
+
+Click the blinking cursor and write down the login code.  
+![image](https://user-images.githubusercontent.com/86149297/128603570-b3869690-3d26-4bfe-84f6-db86a3ed35c0.png)
 
 # 6. Check shilling is being processed (DEMO video)  
 https://youtu.be/XXkYkA9XJ1g
