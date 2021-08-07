@@ -1,3 +1,9 @@
+# 0-1. Do the requirements first!
+https://github.com/AllCoinLab/AutoShill#requirements  
+
+# 0-2. And for the free trial, you need to do this
+https://github.com/AllCoinLab/AutoShill#requirements
+
 # 1. Open this link  
 https://colab.research.google.com/drive/1RSpC0acWMPn0oju-AhuiXW5AGwp1xy01?usp=sharing
 
