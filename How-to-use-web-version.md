@@ -59,9 +59,7 @@ Write down shill text
 Follow instruction of this demo video  
 https://youtu.be/w5V9rBg2T1g  
 
-At the last step, 
-### EDIT: no need to input phone number at this step now  
-Login code will be asked to you.  
+At the last step, Login code will be asked to you.  
 ![image](https://user-images.githubusercontent.com/86149297/128603570-b3869690-3d26-4bfe-84f6-db86a3ed35c0.png)
 
 At the same time, 'Official Telegram' will send you the login code in the Telegram.  
