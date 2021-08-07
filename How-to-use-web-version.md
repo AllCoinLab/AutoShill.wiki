@@ -1,5 +1,5 @@
 # 0-1. Do the requirements first!
-https://github.com/AllCoinLab/AutoShill#requirements  
+https://github.com/AllCoinLab/AutoShill/wiki/Requirements
 
 # 0-2. And for the free trial, you need to do this
 Get the 'api_id' by doing the 'Requirements' and write down here  
