@@ -1,4 +1,4 @@
-# Your shilling account **MUST** be joined in this channel:  
+# Your shilling account **MUST** be joined in this channel
 https://t.me/AutoShillTG
 
 # Generate 'api_id' and 'api_hash'
