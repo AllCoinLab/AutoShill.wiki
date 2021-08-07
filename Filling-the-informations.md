@@ -13,7 +13,7 @@ you can write down in this kind of region to modify it.
 Write down api_id, api_hash and phone number  
 
 ## windows version  
-path: cfg/app.txt 
+path: cfg/app.txt  
 ![image](https://user-images.githubusercontent.com/86149297/128551975-2a6ee4a2-a232-436b-882f-2ef6a500204d.png)
 
 ## web version  
@@ -63,7 +63,7 @@ cfg/groups.txt
 Write down shill text  
 
 ## windows version
-cfg/shill.txt
+cfg/shill.txt  
 ![image](https://user-images.githubusercontent.com/86149297/128552583-61ac924d-4548-4fa1-b575-e2e8e7d7e814.png)
 
 ## web version
