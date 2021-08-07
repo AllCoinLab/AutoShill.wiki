@@ -1,3 +1,9 @@
+# 0-1. Do the requirements first!
+https://github.com/AllCoinLab/AutoShill#requirements  
+
+# 0-2. And for the free trial, you need to do this
+https://github.com/AllCoinLab/AutoShill#requirements
+
 # 1. Go to github  
 https://github.com/AllCoinLab/AutoShill
 
