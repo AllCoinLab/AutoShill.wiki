@@ -28,7 +28,9 @@ You can save/load freely by using this url (with google login)
 https://github.com/AllCoinLab/AutoShill/wiki/Filling-the-informations
 
 # 5. Click each play button from top to bottom to execute the program
-![image](https://user-images.githubusercontent.com/86149297/128557281-f06071e7-378b-4924-a213-58d1c8e48ca7.png)  
+(Play button will appear if you click '[  ]')  
+![image](https://user-images.githubusercontent.com/86149297/128605485-11944250-f068-459c-a047-3540bd58ce03.png)  
+![image](https://user-images.githubusercontent.com/86149297/128557281-f06071e7-378b-4924-a213-58d1c8e48ca7.png)   
 Follow instruction of this demo video  
 https://youtu.be/w5V9rBg2T1g  
 
