@@ -2,7 +2,7 @@
 https://github.com/AllCoinLab/AutoShill#requirements  
 
 # 0-2. And for the free trial, you need to do this
-https://github.com/AllCoinLab/AutoShill#requirements
+https://github.com/AllCoinLab/AutoShill#how-to-use-free-trial
 
 # 1. Go to github  
 https://github.com/AllCoinLab/AutoShill
