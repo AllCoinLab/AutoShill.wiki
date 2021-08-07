@@ -11,12 +11,12 @@ https://colab.research.google.com/drive/1RSpC0acWMPn0oju-AhuiXW5AGwp1xy01?usp=sh
 This is one of Official Google Page, check yourself :)  
 (Ignore if you have already logged in.)
 
-# 3. Click 'Copy to Drive' at the top menu to save to your drive.
+# 3. Click 'Copy to Drive' at the top menu to save to your drive.  
 It should be done because you need to use it later.  
-![image](https://user-images.githubusercontent.com/86149297/128555920-8e3aafe5-53d2-4166-9ffd-ec9f894ae5d4.png)
+![image](https://user-images.githubusercontent.com/86149297/128555920-8e3aafe5-53d2-4166-9ffd-ec9f894ae5d4.png)  
 In mobile, click this 3 horizontal lines  
-![image](https://user-images.githubusercontent.com/86149297/128603221-4d8adbfe-9052-4771-bc7d-a4958170447e.png)
-And click [file] - [save a copy in drive..]
+![image](https://user-images.githubusercontent.com/86149297/128603221-4d8adbfe-9052-4771-bc7d-a4958170447e.png)  
+And click [file] - [save a copy in drive..]  
 ![image](https://user-images.githubusercontent.com/86149297/128603432-d7ab5696-d515-485b-b552-ffaf127a506e.png)
 
 # 4. When copy to drive worked, copy this url for the future use.  
