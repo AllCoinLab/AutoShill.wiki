@@ -31,7 +31,7 @@ as it gathers and analyzes all of your target group to do the optimized shilling
 
 At the same time, 'Official Telegram' will send you the login code in the Telegram.  
 ![image](https://user-images.githubusercontent.com/86149297/128552964-d148d33f-89ef-4582-8e60-d802f4dfdd68.png)
-
+Write down login code and press enter.  
 It will never be asked again unless you erase your session.
 
 # 7. Check shilling is being processed (DEMO video)  
