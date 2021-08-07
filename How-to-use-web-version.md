@@ -24,35 +24,8 @@ You can save/load freely by using this url (with google login)
 ### You can also access and control this url by mobile phone  
 ![image](https://user-images.githubusercontent.com/86149297/128556204-9284cb76-2734-4a45-93a1-3d4aa11046b7.png)
 
-# 4. Fill all the infos in the web page  
-### Follow instructions in each section  
-
-## 4-1. /content/AutoShill/cfg/app.txt  
-Write down api_id, api_hash and phone number  
-
-![image](https://user-images.githubusercontent.com/86149297/128556548-6e02d09c-e338-4568-a59d-95e5b71c2667.png)
-
-
-## 4-2. /content/AutoShill/cfg/ctrl.txt  
-Set values to control this program  
-(upload with image is controlled in here)  
-### If you want to use image for shilling, replace image file in img/shill.png  
-Check step 1 ~ 4 in section 'Access local files through the file-explorer' in this link  
-https://neptune.ai/blog/google-colab-dealing-with-files  
-### **CHECK 'IMAGE RESTRICTIONS' for limitations**  
-![image](https://user-images.githubusercontent.com/86149297/128556681-bdca27ef-601d-4e84-8783-52315fe29085.png)
-
-
-## 4-3. /content/AutoShill/cfg/groups.txt
-Write down all group links you want to shill like examples given  
-![image](https://user-images.githubusercontent.com/86149297/128556938-655d434e-a60b-47e2-b389-0e0bfdeb10cf.png)  
-You can write down based on @ link (@asdfasdf) or full link (https://t.me/asdfasdf)  
-MAKE SURE each groups are separated by at least ONE SPACE or NEWLINE  
-Other than that, you don't need to care for some orders, uppercase or something   
-
-## 4-3. /content/AutoShill/cfg/shill.txt  
-Write down shill text  
-![image](https://user-images.githubusercontent.com/86149297/128557098-8bd0c532-0b92-4494-9677-141744379ff9.png)
+# 4. Fill the informations
+https://github.com/AllCoinLab/AutoShill/wiki/Filling-the-informations
 
 # 5. Click each play button from top to bottom to execute the program
 ![image](https://user-images.githubusercontent.com/86149297/128557281-f06071e7-378b-4924-a213-58d1c8e48ca7.png)  
