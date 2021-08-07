@@ -16,37 +16,8 @@ https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cl
 
 # 3. If you have downloaded ZIP file, unzip it.
 
-# 4. Fill all the infos in the folder  
-### Follow instructions in each file  
-
-![image](https://user-images.githubusercontent.com/86149297/128552510-b862d8cf-cc46-4609-9854-890f89f281b6.png)
-
-
-## 4-1. cfg/app.txt  
-Write down api_id, api_hash and phone number  
-
-![image](https://user-images.githubusercontent.com/86149297/128551975-2a6ee4a2-a232-436b-882f-2ef6a500204d.png)
-
-
-## 4-2. cfg/ctrl.txt  
-Set values to control this program  
-
-![image](https://user-images.githubusercontent.com/86149297/128552093-91128e16-a4a3-43f6-a7c0-df9cf1bfdcc8.png)
-
-### If you want to use image for shilling, replace image file in img/shill.png  
-### **CHECK 'IMAGE RESTRICTIONS' for limitations**  
-
-## 4-3. cfg/groups.txt  
-Write down all group links you want to shill like examples given  
-![image](https://user-images.githubusercontent.com/86149297/128552363-2273ec18-15d7-4f34-8e86-34e1f9544d5d.png)
-
-You can write down based on @ link or full link  
-MAKE SURE each groups are separated by at least ONE SPACE or NEWLINE  
-Other than that, you don't need to care for some orders, uppercase or something   
-
-## 4-4. cfg/shill.txt  
-Write down shill text  
-![image](https://user-images.githubusercontent.com/86149297/128552583-61ac924d-4548-4fa1-b575-e2e8e7d7e814.png)
+# 4. Fill the informations
+https://github.com/AllCoinLab/AutoShill/wiki/Filling-the-informations
 
 # 5. Double Click down.exe to download latest windows exe file  
 Github limits transferring large file so this is the workaround
