@@ -42,7 +42,7 @@ https://neptune.ai/blog/google-colab-dealing-with-files
 ## 4-3. /content/AutoShill/cfg/groups.txt
 Write down all group links you want to shill like examples given  
 ![image](https://user-images.githubusercontent.com/86149297/128556938-655d434e-a60b-47e2-b389-0e0bfdeb10cf.png)  
-You can write down based on @ link or full link  
+You can write down based on @ link (@asdfasdf) or full link (https://t.me/asdfasdf)  
 MAKE SURE each groups are separated by at least ONE SPACE or NEWLINE  
 Other than that, you don't need to care for some orders, uppercase or something   
 
