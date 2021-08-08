@@ -1,5 +1,6 @@
 ### databased is locked
-Restart the runtime  
+Restart runtime  
+![image](https://user-images.githubusercontent.com/86149297/128629997-9b11a3c4-2c55-49c0-aaf0-85b0f566ced0.png)
 
 ### Some Spam / Flood warning message happens  
 It is sign for the mute / ban,  
@@ -9,7 +10,7 @@ Or stop for a few moment and restart.
 Sometimes TG system applies the mute / ban without warning message.  
 This can be caused by user report.  
 As it cannot be avoided as there is no prior notice,  
-I recommend you to erase more shill group and increase 'SLEEP' value
+I recommend you to erase more shill group and increase 'GLOBAL_SLEEP', 'LOCAL_SLEEP' value
 
 ### Security error while unpacking ...
 ### Telegram is having internal issues ...
