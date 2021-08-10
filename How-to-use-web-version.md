@@ -44,7 +44,8 @@ Click the blinking cursor and write down the login code and press enter
 ![image](https://user-images.githubusercontent.com/86149297/128603570-b3869690-3d26-4bfe-84f6-db86a3ed35c0.png)
 
 # 6. Check shilling is being processed (DEMO video)  
-https://youtu.be/XXkYkA9XJ1g
+https://youtu.be/XXkYkA9XJ1g  
+![image](https://user-images.githubusercontent.com/86149297/128553466-c71cf9ea-84c6-492c-9192-a2d63362ff62.png)
 
 # 7. **Enjoy 24/7 Shilling :)**
 
