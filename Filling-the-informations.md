@@ -1,4 +1,6 @@
 Windows version and web version is similar with some different things.  
+Image is just a example, some of them could be added / deleted  
+Follow instructions in each file / section  
 
 For the windows version,  
 you can access each file in the folder to modify it.   
@@ -24,7 +26,6 @@ path: /content/AutoShill/cfg/app.txt
 
 # ctrl.txt
 Set values to control this program  
-(If you are not confident for modifying here, skip this section)  
 (upload with image is controlled in here)  
 ### **CHECK 'IMAGE RESTRICTIONS' for limitations**  
 ### If you want to use image for shilling, replace image file in AutoShill/img/shill.png  
