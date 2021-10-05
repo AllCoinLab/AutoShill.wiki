@@ -18,7 +18,7 @@ my.telegram.org says blahblah
 
 
 # 2. Open this link  
-https://colab.research.google.com/drive/1RSpC0acWMPn0oju-AhuiXW5AGwp1xy01?usp=sharing
+https://colab.research.google.com/drive/1D4ZFmt8MmLeDJ82PdGSPtzSAVke-mKo7?usp=sharing
 
 # 2. Login with your google account  
 This is one of Official Google Service Page, check yourself :)  
