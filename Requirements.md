@@ -1,11 +1,10 @@
 # Your shilling account **MUST** be joined in this channel
-https://t.me/AutoShillTG
+https://t.me/UpFinityChannel
 
-# Generate 'api_id' and 'api_hash'
-Follow this steps in this link: (I think this is easier to follow)  
-https://arshmaan.com/how-to-get-telegram-api-id-and-hash-id/  
-
-Or follow instructions on section 'Obtaining api_id' in this link:    
+# Generate 'api_id' and 'api_hash' from Official Telegram
+- Recommended guide link
+https://arshmaan.com/how-to-get-telegram-api-id-and-hash-id
+- Official guide link (Read 'obtaining api_id' part)
 https://core.telegram.org/api/obtaining_api_id#obtaining-api-id
 
 ### troubleshooting
